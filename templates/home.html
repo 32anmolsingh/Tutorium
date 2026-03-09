@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tutoridge</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+            background: #f5f5f5;
+            transition: background 0.5s ease;
+        }
+        .navbar {
+            background: #333;
+            color:white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .signout{
+            padding: 8px 16px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background: #f44336;
+            color:white
+        }
+        .signout:hover{
+            opacity: 0.9;
+        }
+        .upload-box{
+            display: block;
+            background: white;
+            padding: 40px;
+            width: 90%;
+            max-width: 400px;
+            margin: 30px auto;
+            border: 2px dashed #aaa;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+<div class="navbar">
+
+<h2>Tutorium</h2>
+<form action="/login" method="post">
+<button type="submit" class="signout">Sign Out</button>
+
+</form>
+    </div>
+    <div class="main">
+        <h1> Welcome </h1>
+        <p>Get your homework checked.</p>
+        <p>Upload an image of your homework</p>
+        <form action="/results" method="post" enctype="multipart/form-data">
+    <label class="upload-box">
+        <input type="file" name="homework" accept="image/*">
+    </label>
+    <br>
+    <button type="submit">Upload</button>
+</form>
+    </div>
+
+</body>
+</html>

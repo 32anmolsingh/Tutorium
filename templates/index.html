@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tutoridge</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    text-align:center;
+    background: linear-gradient(135deg,#f0f4ff,#d9e4ff);
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#333;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbutton{
+    padding:8px 16px;
+    font-size:16px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#f44336;
+    color:white;
+}
+
+/* HERO */
+
+.hero{
+    padding:80px 20px 20px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#555;
+}
+
+/* CENTER BUTTONS */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    margin-top:40px;
+}
+
+.loginBtn, .signupBtn{
+    width:140px;
+    height:50px;
+    border:0;
+    font-weight:500;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.loginBtn{
+    background:linear-gradient(45deg,#43e97b,#38f9d7);
+}
+
+.loginBtn:hover{
+    background:linear-gradient(45deg,#36caa1,#2fc1be);
+}
+
+.signupBtn{
+    background:linear-gradient(45deg,#2196F3,#21CBF3);
+}
+
+.signupBtn:hover{
+    background:linear-gradient(45deg,#1976d2,#1e88e5);
+}
+
+/* FEATURES */
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 20px;
+    flex-wrap:wrap;
+}
+
+.feature{
+    background:white;
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<form action="/login" method="post">
+<button class="navbutton">Login</button>
+</form>
+
+<h2>Tutorium</h2>
+
+<form action="/signup" method="post">
+<button class="navbutton">Signup</button>
+</form>
+
+</div>
+
+<div class="hero">
+<h1>Welcome to Tutorium</h1>
+<p>The smarter way to improve your homework and grades.</p>
+</div>
+
+<div class="buttons">
+
+<form action="/login" method="post">
+<button class="loginBtn">Login</button>
+</form>
+
+<form action="/signup" method="post">
+<button class="signupBtn">Signup</button>
+</form>
+
+</div>
+
+<div class="features">
+
+<div class="feature">
+<h2>Correctly</h2>
+<p>Do your homework correctly</p>
+</div>
+
+<div class="feature">
+<h2>Practice</h2>
+<p>Practice with the correct information</p>
+</div>
+
+<div class="feature">
+<h2>Better Results</h2>
+<p>Get better grades</p>
+</div>
+
+</div>
+
+</body>
+</html>

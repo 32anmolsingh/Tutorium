@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Homework Results</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 40px; background: #f0f4ff; }
+        ul { list-style-type: none; padding: 0; }
+        li { background: white; padding: 15px; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .question { font-weight: bold; margin-bottom: 5px; }
+        .correct { color: green; }
+        .mistake { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Homework Results</h1>
+    <ul>
+        {% for question, data in results.items() %}
+        <li>
+            <div class="question">{{ question }}</div>
+            <div>Correct Answer: <span class="correct">{{ data.correct_answer }}</span></div>
+            <div>Student Mistake:
+                {% if data.student_mistake %}
+                    <span class="mistake">{{ data.student_mistake }}</span>
+                {% else %}
+                    None
+                {% endif %}
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
